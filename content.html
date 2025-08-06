@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crypto Wallet & Tracker - Tech Stack</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800 px-6 py-10">
+
+  <div class="max-w-5xl mx-auto space-y-12">
+
+    <!-- 🧠 Blockchain Layer -->
+    <section>
+      <h2 class="text-3xl font-bold mb-2">🧠 1. Blockchain Layer</h2>
+      <p class="mb-4">Handles wallet operations, transactions, and interaction with crypto networks.</p>
+      <div class="overflow-x-auto">
+        <table class="min-w-full bg-white rounded-lg shadow-md">
+          <thead class="bg-gray-200">
+            <tr>
+              <th class="text-left px-4 py-2">Component</th>
+              <th class="text-left px-4 py-2">Tech</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-t">
+              <td class="px-4 py-2">Blockchain</td>
+              <td class="px-4 py-2">Ethereum Testnet (Goerli or Sepolia), Polygon Mumbai</td>
+            </tr>
+            <tr class="border-t">
+              <td class="px-4 py-2">Smart Contract</td>
+              <td class="px-4 py-2">Optional – for token transfers</td>
+            </tr>
+            <tr class="border-t">
+              <td class="px-4 py-2">Development Tools</td>
+              <td class="px-4 py-2">Hardhat or Truffle</td>
+            </tr>
+            <tr class="border-t">
+              <td class="px-4 py-2">Node Provider</td>
+              <td class="px-4 py-2">Alchemy, Infura</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 🌐 Frontend -->
+    <section>
+      <h2 class="text-3xl font-bold mb-2">🌐 2. Frontend (User Interface)</h2>
+      <p class="mb-4">The actual wallet UI that users will interact with.</p>
+      <div class="overflow-x-auto">
+        <table class="min-w-full bg-white rounded-lg shadow-md">
+          <thead class="bg-gray-200">
+            <tr>
+              <th class="text-left px-4 py-2">Component</th>
+              <th class="text-left px-4 py-2">Tech</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-t">
+              <td class="px-4 py-2">Framework</td>
+              <td class="px-4 py-2">React.js / Next.js</td>
+            </tr>
+            <tr class="border-t">
+              <td class="px-4 py-2">Styling</td>
+              <td class="px-4 py-2">Tailwind CSS / Chakra UI</td>
+            </tr>
+            <tr class="border-t">
+              <td class="px-4 py-2">Wallet Integration</td>
+              <td class="px-4 py-2">MetaMask via ethers.js or web3.js</td>
+            </tr>
+            <tr class="border-t">
+              <td class="px-4 py-2">QR Code Generator</td>
+              <td class="px-4 py-2">qrcode.react</td>
+            </tr>
+            <tr class="border-t">
+              <td class="px-4 py-2">Charts & Tracker UI</td>
+              <td class="px-4 py-2">Chart.js or Recharts</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 🧰 Backend -->
+    <section>
+      <h2 class="text-3xl font-bold mb-2">🧰 3. Backend (Optional but Recommended)</h2>
+      <p class="mb-4">For logging transactions, wallet history, and generating reports.</p>
+      <div class="overflow-x-auto">
+        <table class="min-w-full bg-white rounded-lg shadow-md">
+          <thead class="bg-gray-200">
+            <tr>
+              <th class="text-left px-4 py-2">Component</th>
+              <th class="text-left px-4 py-2">Tech</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-t">
+              <td class="px-4 py-2">Backend Framework</td>
+              <td class="px-4 py-2">Node.js + Express</td>
+            </tr>
+            <tr class="border-t">
+              <td class="px-4 py-2">Database</td>
+              <td class="px-4 py-2">MongoDB / Firebase</td>
+            </tr>
+            <tr class="border-t">
+              <td class="px-4 py-2">Scheduler</td>
+              <td class="px-4 py-2">Node Cron</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 🔑 Wallet Functions -->
+    <section>
+      <h2 class="text-3xl font-bold mb-2">🔑 4. Wallet/Transaction Functions</h2>
+      <p class="mb-4">Core functionalities your app should implement:</p>
+      <div class="overflow-x-auto">
+        <table class="min-w-full bg-white rounded-lg shadow-md">
+          <thead class="bg-gray-200">
+            <tr>
+              <th class="text-left px-4 py-2">Functionality</th>
+              <th class="text-left px-4 py-2">Description</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-t">
+              <td class="px-4 py-2">🔐 Connect Wallet</td>
+              <td class="px-4 py-2">Use MetaMask + ethers.js to connect</td>
+            </tr>
+            <tr class="border-t">
+              <td class="px-4 py-2">🧾 View Balance</td>
+              <td class="px-4 py-2">Fetch ETH/MATIC balance</td>
+            </tr>
+            <tr class="border-t">
+              <td class="px-4 py-2">💸 Send Funds</td>
+              <td class="px-4 py-2">Input address + amount → sign via MetaMask</td>
+            </tr>
+            <tr class="border-t">
+              <td class="px-4 py-2">📊 Track History</td>
+              <td class="px-4 py-2">Log transactions in DB (optional)</td>
+            </tr>
+            <tr class="border-t">
+              <td class="px-4 py-2">📥 Receive Funds</td>
+              <td class="px-4 py-2">Display wallet QR code</td>
+            </tr>
+            <tr class="border-t">
+              <td class="px-4 py-2">📈 Analytics</td>
+              <td class="px-4 py-2">Show weekly/monthly spending charts</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 🧪 Testing Tools -->
+    <section>
+      <h2 class="text-3xl font-bold mb-2">🧪 Testing Tools</h2>
+      <div class="overflow-x-auto">
+        <table class="min-w-full bg-white rounded-lg shadow-md">
+          <thead class="bg-gray-200">
+            <tr>
+              <th class="text-left px-4 py-2">Tool</th>
+              <th class="text-left px-4 py-2">Use</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-t">
+              <td class="px-4 py-2">Ganache</td>
+              <td class="px-4 py-2">Local blockchain testing</td>
+            </tr>
+            <tr class="border-t">
+              <td class="px-4 py-2">Hardhat</td>
+              <td class="px-4 py-2">Smart contract deployment/testing</td>
+            </tr>
+            <tr class="border-t">
+              <td class="px-4 py-2">Remix IDE</td>
+              <td class="px-4 py-2">Web-based contract testing</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </div>
+
+</body>
+</html>
